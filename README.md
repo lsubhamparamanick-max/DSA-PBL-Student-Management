@@ -98,10 +98,10 @@ ID     Name                   Fees (INR)   Status     Course     Grade
 ## 🖼️ Output Screenshots
 
 ### 1. Main Menu
-![Main Menu](screenshots/menu.png)
+![Main Menu](menu.png)
 
 ### 2. Adding a Student Record
-![Add Student Record](screenshots/add_student.png)
+![Add Student Record](add_student.png)
 
 ### 3. Viewing Saved Records
-![View Saved Records](screenshots/view_records.png)
+![View Saved Records](view_rechords.png)
