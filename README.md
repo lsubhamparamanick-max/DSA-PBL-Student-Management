@@ -26,10 +26,14 @@ Design and implement a structure-oriented persistent data management system in C
 ```bash
 gcc student_management.c -o student_management
 ./student_management
+```
 
-Test Cases & Sample Output
-Test Case 1: Authentication (Invalid & Valid Login)
+---
 
+## 🧪 Test Cases & Sample Output
+
+### Test Case 1: Authentication (Invalid & Valid Login)
+```text
 ==================================================
                SYSTEM AUTHENTICATION              
 ==================================================
@@ -41,9 +45,10 @@ User ID  : admin
 Password : admin123
 
 [SUCCESS] Login successful! Welcome, admin.
+```
 
-Test Case 2: Register Student, Pay Fees & Allot Course
-
+### Test Case 2: Register Student, Pay Fees & Allot Course
+```text
 Enter your choice: 1
 Enter Student ID (numeric): 101
 Enter Student Name: Subham Paramanick
@@ -60,9 +65,10 @@ Select Course to Allot:
 4. Web (Web Development)
 Choice (1-4): 1
 [SUCCESS] Fees (Rs. 15000.00) recorded and course 'DS' allotted to Subham Paramanick.
+```
 
-Test Case 3: Declare Result & Display All Records
-
+### Test Case 3: Declare Result & Display All Records
+```text
 Enter your choice: 3
 Enter Student ID: 101
 
@@ -80,16 +86,16 @@ ID     Name                   Fees (INR)   Status     Course     Grade
 ------------------------------------------------------------------------------
 101    Subham Paramanick      15000.00     Paid       DS         Excellent   
 ==============================================================================
+```
 
-Test Case 4: Persistent Storage Verification
+### Test Case 4: Persistent Storage Verification
+- Choose option **7 (Save & Exit)**.
+- Restart the program, log in again, and select option **4 (Display All Students)**.
+- Record `101` (`Subham Paramanick | DS | Excellent`) is automatically loaded from `students.dat`.
 
-Choose option 7 (Save & Exit).
+---
 
-Restart the program, log in again, and select option 4 (Display All Students).
-
-Record 101 (Subham Paramanick | DS | Excellent) is automatically loaded from students.dat.
-
-## Output Screenshots
+## 🖼️ Output Screenshots
 
 ### 1. Main Menu
 ![Main Menu](screenshots/menu.png)
