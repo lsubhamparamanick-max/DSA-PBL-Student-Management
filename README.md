@@ -89,3 +89,13 @@ Restart the program, log in again, and select option 4 (Display All Students).
 
 Record 101 (Subham Paramanick | DS | Excellent) is automatically loaded from students.dat.
 
+## Output Screenshots
+
+### 1. Main Menu
+![Main Menu](screenshots/menu.png)
+
+### 2. Adding a Student Record
+![Add Student Record](screenshots/add_student.png)
+
+### 3. Viewing Saved Records
+![View Saved Records](screenshots/view_records.png)
